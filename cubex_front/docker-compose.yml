@@ -1,0 +1,11 @@
+services:
+  cubex-front:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cubex_front_prod
+    restart: unless-stopped
+    ports:
+      - "3100:3000"
+    environment:
+      - NODE_ENV=production
